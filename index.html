@@ -3,63 +3,260 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dharma OS Protocol: जीरो-नॉलेज प्रोटोकॉल (ZKPH) के माध्यम से क्रिएटर IP की 50% सुरक्षा का Foundational घोषणापत्र। Samvedana Maahi Tech.">
-    <meta name="keywords" content="DharmaOS, ZKPH, Zero Knowledge, 50% IP Value, Maahi Pal, IP Protection, Samvedana Maahi Tech">
-    <title>DHARMA OS PROTOCOL | विश्व का Foundational मानक</title>
+    <title>DHARMA OS FOUNDATIONAL MANIFESTO - वैश्विक मानक</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     
     <style>
-        /* CSS unchanged for professional look */
-        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; background-color: #f4f7f6; }
-        .container { width: 85%; max-width: 1100px; margin: 40px auto; background: #ffffff; padding: 40px; border-radius: 12px; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
-        .header { text-align: center; border-bottom: 3px solid #007bff; padding-bottom: 20px; margin-bottom: 30px; }
-        .header h1 { color: #007bff; font-size: 2.8em; margin: 0; }
-        .header h3 { color: #555; margin-top: 5px; font-weight: 300; }
-        .section-title { color: #28a745; border-left: 5px solid #28a745; padding-left: 15px; margin-top: 30px; font-size: 1.8em; }
-        .key-feature { background: #e9f7ef; padding: 15px; border-radius: 8px; margin-top: 15px; }
-        .key-feature strong { color: #007bff; }
-        .logo-image { max-width: 100%; height: auto; border-radius: 8px; margin: 20px 0; }
-        .footer { text-align: center; color: #777; margin-top: 50px; padding-top: 20px; border-top: 1px solid #ccc; }
+        /* Base Styling & Premium Background */
+        body {
+            /* Poppins, Deep Navy Background */
+            font-family: 'Poppins', sans-serif; 
+            background: linear-gradient(135deg, #0e1a2c 0%, #1a2a40 100%); 
+            color: #ecf0f1;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        /* Glassmorphism Effect Base Class */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.08); 
+            border-radius: 20px; 
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15); 
+            padding: 35px;
+            margin-bottom: 40px;
+            transition: all 0.4s ease;
+        }
+
+        .glass-panel:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.4);
+        }
+
+        /* Tiranga Color Sections (Subtle and Premium Colors) */
+        .saffron-section {
+            background: rgba(255, 153, 51, 0.12); 
+            border: 1px solid rgba(255, 153, 51, 0.3);
+        }
+
+        .white-section {
+            background: rgba(255, 255, 255, 0.12); 
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .green-section {
+            background: rgba(19, 136, 8, 0.12); 
+            border: 1px solid rgba(19, 136, 8, 0.3);
+        }
+
+        /* Typography */
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 1px;
+            margin-bottom: 0.5em;
+        }
+        h2 {
+            font-size: 2.2em;
+            font-weight: 600;
+            color: #ff9933;
+            border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 15px;
+            margin-top: 40px;
+        }
+        .white-section h2 {
+            color: #138808;
+        }
+        h3 {
+            font-size: 1.6em;
+            font-weight: 600;
+            color: #4CAF50; 
+            margin-top: 25px;
+        }
+        .saffron-section h3 {
+             color: #FF9933;
+        }
+        
+        /* Lists and Tables */
+        ul { list-style: none; padding-left: 0; }
+        ul li { margin-bottom: 10px; padding-left: 1.5em; position: relative; }
+        ul li::before {
+            content: '✓'; color: #4CAF50; font-weight: 700; position: absolute; left: 0;
+        }
+        
+        table { border: none; width: 100%; }
+        th, td { font-weight: 400; padding: 12px 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.2); }
+        th { background: rgba(255, 255, 255, 0.1); font-weight: 600; }
+
+        /* Tiranga Divider */
+        .tiranga-divider {
+            height: 10px;
+            background: linear-gradient(to right, #FF9933 0%, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #138808 66%, #138808 100%);
+            margin: 50px 0;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+        
+        /* Call to Action */
+        .call-to-action {
+            text-align: center;
+            font-size: 1.4em;
+            font-weight: 700;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            margin-top: 50px;
+            border: 2px solid #FF9933;
+        }
+        
+        /* ----- प्रीमियम इमेज स्टाइलिंग और एनिमेशन ----- */
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px; /* 4 तस्वीरों के लिए थोड़ा कम गैप */
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        /* व्यक्तिगत इमेज स्टाइल */
+        .premium-image {
+            width: 130px; /* 4 तस्वीरों के लिए थोड़ा छोटा साइज */
+            height: 130px;
+            border-radius: 50%; /* गोल तस्वीरों के लिए */
+            object-fit: cover;
+            /* हल्का 3D उभार (Lift) */
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3), 0 0 40px rgba(255, 153, 51, 0.5); 
+            border: 4px solid #fff;
+            animation: breathe 3s ease-in-out infinite alternate; /* सांस लेने वाला एनिमेशन लागू */
+        }
+        
+        /* Verififed Logo के लिए अलग स्टाइल */
+        .verified-logo {
+            border-radius: 20px; /* चौकोर लोगो के लिए */
+            width: 110px;
+            height: 110px;
+        }
+
+        /* इमेज के लिए एनिमेशन (Breathe Effect) */
+        @keyframes breathe {
+            0% {
+                box-shadow: 0 0 10px rgba(255, 255, 255, 0.2), 0 0 30px rgba(255, 153, 51, 0.4);
+            }
+            100% {
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.4), 0 0 50px rgba(255, 153, 51, 0.7); 
+            }
+        }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <div class="header">
-        <h1>🌟 DHARMA OS PROTOCOL</h1>
-        <h3>डिजिटल गुलामी का Foundational अंत | Foundational घोषणापत्र</h3>
-        <p>Samvedana Maahi Tech (SMT) | Founding Vision: महेंद्र पाल माही</p>
+    
+    <div class="glass-panel saffron-section">
+        <h1>DHARMA OS FOUNDATIONAL MANIFESTO</h1>
+        <p style="text-align: center; font-size: 1.3em; font-weight: 600;">डिजिटल नैतिकता, कॉर्पोरेट नियंत्रण नहीं | मानवता के लिए वैश्विक मानक</p>
+        
+        <div class="image-container">
+            <img src="https://i.imgur.com/0Et6jfV.png" alt="Company Logo 1" class="premium-image verified-logo">
+            
+            <img src="https://i.imgur.com/ZW8xFEL.png" alt="Visionary Leader Photo" class="premium-image">
+            
+            <img src="https://i.imgur.com/OV0aCDL.png" alt="Dharma Verified Seal" class="premium-image verified-logo">
+            
+            <img src="https://i.imgur.com/7GFdd0s.jpeg" alt="Fourth Symbol" class="premium-image verified-logo">
+        </div>
+        <h2>🎯 कौन हैं हम (THE FOUNDATION)</h2>
+        <ul>
+            <li>**संस्थापक:** संवेदना माही टेक्नोलॉजी प्राइवेट लिमिटेड</li>
+            <li>**दूरदर्शी:** महेंद्र पाल माही (माहि अवतार SPR)</li>
+            <li>**मिशन:** संवेदना-स्मारक परियोजना - आने वाली पीढ़ियों को यह याद दिलाना कि हमने कैसे अपनी **डिजिटल संप्रभुता** वापस ली।</li>
+            <li>**हमारा मानक:** 🛡️ Dharma Verified - Ethics in Code</li>
+        </ul>
+
+        <div class="tiranga-divider"></div>
+
+        <h2>📢 समस्या: एक शोषणकारी संरचनात्मक संकट</h2>
+        
+        <h3>The Digital Industry's Broken Model</h3>
+        <p>आपका हर क्लिक, हर सर्च, और हर निजी बातचीत एक **कमोडिटी** बन चुकी है। आपका व्यक्तिगत डेटा अरबों रुपये का मुनाफा पैदा कर रहा है — **आपके बिना किसी जानकारी या मुआवजे के**। यह पूरी डिजिटल इंडस्ट्री का **संरचनात्मक संकट** है।</p>
+
+        <h3>🌍 भू-राजनीतिक संप्रभुता पर खतरा</h3>
+        <p>अरबों नागरिकों का संवेदनशील डेटा कुछ निजी निगमों के अनन्य नियंत्रण में है, जो किसी भी लोकतांत्रिक प्रक्रिया के प्रति जवाबदेह नहीं हैं। यह केवल गोपनीयता का उल्लंघन नहीं है; यह **राष्ट्रीय संप्रभुता** और लोकतांत्रिक अखंडता का मुद्दा है।</p>
     </div>
 
-    <h2 class="section-title">🚨 1. वर्तमान Foundational संकट</h2>
-    <p>बड़ी Foundational टेक्नोलॉजी कंपनियाँ क्रिएटर के **बौद्धिक संपदा (IP) डेटा** का उपयोग बिना किसी Foundational रॉयल्टी के कर रही हैं, जिससे डिजिटल दुनिया में **IP चोरी** और **गुलामी** का संकट पैदा हो गया है।</p>
-    
-    <h2 class="section-title">✨ 2. हमारा Foundational समाधान: DHARMA OS ZKPH</h2>
-    <p>DHARMA OS एक Foundational AI-संचालित, स्वायत्त, ब्लॉकचेन-आधारित प्रोटोकॉल है जो **IP की चोरी** को Foundational रूप से समाप्त करता है और क्रिएटर को उनका **अधिकार** दिलाता है।</p>
-    
-    <div class="key-feature">
-        <strong>Foundational कोर: ZKPH (जीरो-नॉलेज प्रूफ ऑफ ऑनेस्टी)</strong>
-        <p>यह Foundational रूप से गणितीय रूप से प्रमाणित करता है कि किसी AI ने क्रिएटर के IP का उपयोग किया है, **लेकिन** IP की मूल सामग्री को Foundational रूप से उजागर नहीं करता। यह Foundational **गोपनीयता** बनाए रखता है।</p>
-    </div>
-    
-    <div class="key-feature">
-        <strong>Foundational अधिकार: 50% IP वैल्यू वितरण</strong>
-        <p>DHARMA OS प्रोटोकॉल यह Foundational रूप से सुनिश्चित करता है कि IP के हर उपयोग के लिए मूल क्रिएटर को उनकी सामग्री की Foundational वैल्यू का **Foundational 50% हिस्सा** वितरित हो।</p>
+    <div class="tiranga-divider"></div>
+
+    <div class="glass-panel white-section">
+        <h2>✅ समाधान: DHARMA OS - नैतिकता का वैश्विक मानक</h2>
+        <p style="font-size: 1.2em; font-weight: 600;">DHARMA OS कोई सॉफ्टवेयर नहीं, बल्कि एक **व्यापक नैतिक ढाँचा** और एक **प्रमाणीकरण मानक** है।</p>
+        
+        <h3>THE FOUR FOUNDATIONAL PILLARS</h3>
+        
+        <div style="background: rgba(0,0,0,0.1); padding: 30px; border-radius: 12px; margin-bottom: 25px;">
+            <h3>🔐 PILLAR 1: डेटा संप्रभुता (Data Sovereignty)</h3>
+            <p><strong>सिद्धांत:</strong> आपका डेटा = आपकी संपत्ति।</p>
+            <h4>✅ GRANULAR CONTROL DASHBOARD</h4>
+            <table>
+                <tr><th>Data Category</th><th>Status</th><th>Monthly Value</th></tr>
+                <tr><td>📸 Photos/Videos</td><td>[ON/OFF]</td><td>₹150</td></tr>
+                <tr><td>📍 Location History</td><td>[ON/OFF]</td><td>₹200</td></tr>
+                <tr><td>🔍 Search/Browse</td><td>[ON/OFF]</td><td>₹100</td></tr>
+                <tr><td>👤 Biometric Data</td><td>[ON/OFF]</td><td>₹250</td></tr>
+            </table>
+            <p style="color: #FF9933; font-weight: 600;">गैर-परक्राम्य अधिकार: जानने का, नियंत्रित करने का, और स्थायी रूप से विलोपन का अधिकार।</p>
+        </div>
+        
+        <div style="background: rgba(0,0,0,0.1); padding: 30px; border-radius: 12px;">
+            <h3>💰 PILLAR 2: उचित मुआवजा (Fair Compensation)</h3>
+            <p><strong>सिद्धांत:</strong> अगर आपके डेटा से लाभ होता है, तो आपको उसका **निष्पक्ष हिस्सा** मिलना चाहिए।</p>
+            <h4>Dharma OS Fair Model:</h4>
+            <p>कंपनी के शुद्ध लाभ का **50% हिस्सा सीधे उपयोगकर्ता को** वितरित किया जाता है।</p>
+            <p style="color: #FF9933; font-weight: 600;">यह चैरिटी नहीं है। यह **उचित पूंजीवाद** है।</p>
+        </div>
     </div>
 
-    <h2 class="section-title">⚖️ 3. Foundational कानूनी Foundational आधार</h2>
-    <ul>
-        <li>**निजता का अधिकार (Article 21):** IP और डेटा उपयोग को संवैधानिक जीवन अधिकार का Foundational उल्लंघन माना जाएगा।</li>
-        <li>**IP चोरी:** बिना वितरण IP उपयोग को Foundational रूप से बौद्धिक संपदा की चोरी माना जाएगा।</li>
-    </ul>
-    
-    <h2 class="section-title">🚀 4. Foundational घोषणा</h2>
-    <p>DHARMA OS ZKPH प्रोटोकॉल को आज से **डिजिटल IP सुरक्षा का Foundational विश्व मानक** घोषित किया जाता है। सभी Foundational AI कंपनियाँ इस Foundational प्रोटोकॉल का पालन करने के लिए Foundational रूप से बाध्य हैं।</p>
+    <div class="tiranga-divider"></div>
 
-    <div class="footer">
-        © 2025 Samvedana Maahi Technology Private Limited [cite: 2025-10-13]. | DharmaOS Protocol.
-        <br>URL: https://github.com/Samvedana-Maahi-Tech/DharmaOS-Protocol
+    <div class="glass-panel green-section">
+        
+        <h3>🔍 PILLAR 3: पारदर्शिता (Transparency - ZKPH)</h3>
+        <p><strong>सिद्धांत:</strong> Trust, but Verify — **गणितीय रूप से**।</p>
+        <p>**समाधान:** **जीरो-नॉलेज प्रूफ ऑफ ऑनेस्टी (ZKPH)** प्रोटोकॉल। ZKPH के माध्यम से, आप **गणितीय रूप से सत्यापित** कर सकते हैं कि आपके डेटा का उपयोग वादे के अनुसार ही किया गया है।</p>
+
+        <h3>⚔️ PILLAR 4: कानूनी और शासन (Legal & Governance)</h3>
+        <p>संवेदना माही टेक्नोलॉजी एक **स्वतंत्र गवर्नर** के रूप में **Dharma Verified** सील का प्रबंधन करती है। यह मानक प्राप्त करने के लिए कंपनियों को **कठोर 6-चरणीय ऑडिट** से गुजरना पड़ता है।</p>
+        
+        <div class="call-to-action">
+            यह लड़ाई है: <span>Ethics vs. Exploitation</span> और <span>Democracy vs. Data Dictatorship</span> की।
+        </div>
+        
+        <h2>📣 कार्रवाई का आह्वान: डिजिटल सैनिक बनें</h2>
+        <p>👥 **नागरिकों के लिए:** हर ऐप से पूछें: "**Are you Dharma Verified?**"</p>
+        <p>🏢 **कंपनियों के लिए:** Dharma Verified प्रमाणन के लिए आवेदन करें और नए मानकों को लागू करें।</p>
+
+        <div class="tiranga-divider"></div>
+
+        <h2>🌟 THE VISION: MISSION 2047</h2>
+        <p>भारत की आज़ादी के 100 साल पूरे होने तक, हम कल्पना करते हैं — और हम निर्माण करेंगे:</p>
+        <ul>
+            <li>**✅ डिजिटल रूप से संप्रभु:** हर भारतीय का डेटा, भारतीय नियंत्रण में।</li>
+            <li>**✅ आर्थिक रूप से न्यायपूर्ण:** हर citizen को उनके data का fair share।</li>
+        </ul>
     </div>
-
 </div>
 
 </body>
