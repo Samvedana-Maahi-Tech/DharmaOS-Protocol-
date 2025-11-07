@@ -3,43 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <title>DHARMA OS FOUNDATIONAL MANIFESTO - डिजिटल नैतिकता का वैश्विक मानक</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Poppins:wght@900&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <meta name="description" content="Dharma OS: The World's First Ethical Standard for Digital Technology. Join the movement for Data Sovereignty and Fair Compensation. #DharmaVerified">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://samvednamahitech.com">
+    <meta property="og:title" content="Dharma OS: Digital Ethics & Governance Standard 🛡️">
+    <meta property="og:description" content="Dharma OS: The World's First Ethical Standard for Digital Technology. Join the movement for Data Sovereignty and Fair Compensation. #DharmaVerified">
+    <meta property="og:image" content="https://samvednamahitech.com/assets/og-dharma-share.jpg">
+    <link rel="icon" href="https://samvednamahitech.com/assets/favicon.ico" type="image/x-icon">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     
     <style>
         /* Define Final Colors for Best Readability and Premium Look */
         :root {
             --premium-golden-color: #FFD700; /* Standard Gold - Used for all highlights */
-            --main-text-color: #FFFFFF;     /* Pure White - Best for readability on dark background */
-            --dark-navy: #17243b;
-            --deep-black: #0d131f;
+            --main-text-color: #FFFFFF;     /* Pure White - Best for readability on dark background */
+            --dark-navy: #101828; /* Slightly darker for more contrast */
+            --deep-black: #050810;
         }
 
-        /* 1. BASE LAYER: Subtle Tiranga Background */
+        /* 1. BASE LAYER: Subtle Tiranga Pattern Background */
         body {
-            font-family: 'Inter', sans-serif; 
-            background: linear-gradient(135deg, 
-                #FF9933 0%, #FF9933 10%, 
-                #FFFFFF 10%, #FFFFFF 20%, 
-                #138808 20%, #138808 30%, 
-                var(--deep-black) 30%, var(--deep-black) 100% 
-            );
+            font-family: 'Inter', sans-serif; 
+            /* Subtle Tiranga Pattern - very faint, just to give a feel */
+            background-color: var(--deep-black); 
+            background-image: 
+                linear-gradient(to right, rgba(255, 153, 51, 0.03) 1%, transparent 1%), 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1%, transparent 1%), 
+                linear-gradient(to right, rgba(19, 136, 8, 0.03) 1%, transparent 1%);  
+            background-size: 33.33% 100%, 33.33% 100%, 33.33% 100%; 
+            background-position: 0% 0%, 33.33% 0%, 66.66% 0%; 
             background-attachment: fixed;
             color: var(--main-text-color);
             margin: 0;
             padding: 0;
             line-height: 1.7;
             overflow-x: hidden;
-            font-weight: 500;
+            font-weight: 400; 
         }
 
         .container {
-            max-width: 900px;
+            max-width: 950px; 
             margin: 50px auto;
-            padding: 0 15px; /* Added mobile padding */
+            padding: 0 15px; 
             box-sizing: border-box;
         }
-        
+
         /* Keyframes for the Animated Border */
         @keyframes glowing-border {
             0% { box-shadow: 0 0 10px var(--premium-golden-color), 0 0 20px var(--premium-golden-color) inset; border-color: var(--premium-golden-color); }
@@ -47,232 +62,281 @@
             100% { box-shadow: 0 0 10px var(--premium-golden-color), 0 0 20px var(--premium-golden-color) inset; border-color: var(--premium-golden-color); }
         }
 
-        /* 2. MANIFESTO LAYER: Lifted, Dark Container with Animated Border */
+        /* 2. MANIFESTO LAYER: Lifted, Dark Container with Animated Border and subtle inner glow */
         .glass-manifesto {
             background: var(--dark-navy);
             border-radius: 25px;
             box-shadow: 0 15px 50px 0 rgba(0, 0, 0, 0.7);
-            border: 3px solid var(--premium-golden-color); 
-            animation: glowing-border 4s infinite alternate; /* Slow, gentle glow */
+            border: 3px solid var(--premium-golden-color); 
+            animation: glowing-border 4s infinite alternate; 
             padding: 40px;
             transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden; 
         }
-        
+        /* Inner subtle pulsing glow */
+        .glass-manifesto::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border-radius: 25px;
+            box-shadow: 0 0 30px var(--premium-golden-color) inset;
+            opacity: 0.1;
+            animation: inner-pulse 5s infinite alternate;
+        }
+        @keyframes inner-pulse {
+            0% { opacity: 0.05; }
+            100% { opacity: 0.15; }
+        }
+
         /* Typography - Main text white, Headings/Highlights Gold */
         h1 {
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Orbitron', sans-serif; 
             text-align: center;
-            font-size: clamp(2.2em, 8vw, 3.8em);
+            font-size: clamp(2.5em, 9vw, 4.2em); 
             font-weight: 900;
-            color: var(--premium-golden-color); 
-            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8); 
+            color: var(--premium-golden-color); 
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9); 
             margin-bottom: 0.5em;
+            letter-spacing: 2px; 
         }
         h2 {
-            font-family: 'Inter', sans-serif;
-            font-size: clamp(1.8em, 6vw, 2.4em);
+            font-family: 'Orbitron', sans-serif; 
+            font-size: clamp(2em, 7vw, 2.8em);
             font-weight: 800;
-            color: var(--premium-golden-color); 
-            border-bottom: 3px solid rgba(255, 215, 0, 0.7); 
-            padding-bottom: 12px;
-            margin-top: 45px;
+            color: var(--premium-golden-color); 
+            border-bottom: 3px solid rgba(255, 215, 0, 0.7); 
+            padding-bottom: 15px; 
+            margin-top: 55px; 
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
         }
         h3 {
-            font-size: 1.5em;
+            font-size: 1.6em; 
             font-weight: 700;
-            color: var(--premium-golden-color); 
-            margin-top: 25px;
+            color: var(--premium-golden-color); 
+            margin-top: 30px;
+            text-shadow: 0 0 3px rgba(0,0,0,0.5);
         }
         p, ul li, table, th, td {
-             font-weight: 600;
-             font-size: clamp(1rem, 4vw, 1.15rem);
-             color: var(--main-text-color); /* Pure White for Clarity */
+            font-weight: 500; 
+            font-size: clamp(1rem, 4vw, 1.15rem);
+            color: var(--main-text-color); 
         }
-        
+
         /* Highlight Specific Text to PREMIUM GOLD */
         .highlight {
-            color: var(--premium-golden-color); 
-            font-weight: 800; 
-            text-shadow: 0 0 5px rgba(255, 215, 0, 0.8); 
-        }
-        .contact-info {
-            color: var(--premium-golden-color);
-            font-weight: 700;
-            text-align: center;
-            margin-top: 10px;
-            font-size: clamp(1em, 4vw, 1.3em);
-            line-height: 1.4;
-            display: block;
-        }
-        .contact-info a {
-            color: var(--premium-golden-color);
-            text-decoration: none;
-            font-weight: 800;
+            color: var(--premium-golden-color); 
+            font-weight: 700; 
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.6); 
         }
 
         /* Image Styling (Your 4 Photos) */
-        .image-container { display: flex; justify-content: center; align-items: center; gap: 20px; margin: 30px 0; flex-wrap: wrap; }
+        .image-container { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            gap: 25px; 
+            margin: 40px 0; 
+            flex-wrap: wrap; 
+        }
         .premium-image {
-            width: 120px; height: 120px; border-radius: 50%; /* Rounded for Photo */
+            width: 130px; height: 130px; 
+            border-radius: 50%; 
             object-fit: cover;
-            box-shadow: 0 0 10px var(--premium-golden-color), 0 0 30px var(--premium-golden-color); 
-            border: 4px solid var(--premium-golden-color); 
+            box-shadow: 0 0 15px var(--premium-golden-color), 0 0 40px var(--premium-golden-color); 
+            border: 5px solid var(--premium-golden-color); 
+            transition: transform 0.3s ease; 
         }
-        /* Style specifically for logos that are not the main photo */
-        .logo-style { border-radius: 15px; width: 100px; height: 100px; }
-        
+        .premium-image:hover {
+            transform: scale(1.05); 
+        }
+        .verified-logo { border-radius: 15px; width: 110px; height: 110px; } 
+
         /* Lists and Tables */
-        ul li::before { content: '🌟'; color: var(--premium-golden-color); }
-        th { background: rgba(255, 215, 0, 0.1); color: var(--premium-golden-color); font-weight: 700; }
-        
-        /* CTA - White Background Section (Digital Soldier) */
-        .cta-white-section {
-            background-color: white;
-            padding: 40px 20px;
-            margin-top: 50px; 
-            text-align: center;
-            border-radius: 25px; 
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-        .cta-white-section h3 {
-            color: var(--dark-navy);
-            font-size: clamp(1.8em, 6vw, 2.5em);
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
-        }
-        .cta-white-section p, .cta-white-section h4 {
-            color: var(--dark-navy); 
-            font-weight: 700;
-            margin-bottom: 20px;
+        ul { padding-left: 20px; } 
+        ul li { margin-bottom: 12px; position: relative; }
+        ul li::before { 
+            content: '🌟'; 
+            color: var(--premium-golden-color); 
+            position: absolute; 
+            left: -20px; 
+            font-size: 1.3em; 
         }
 
-        /* Telegram Section - New section with link */
-        .telegram-section {
-            background-color: var(--dark-navy); 
-            color: var(--main-text-color);
-            padding: 30px 20px;
-            margin-top: 20px;
-            border-radius: 25px;
-            text-align: center;
-            border: 2px solid var(--premium-golden-color);
+        /* Custom icons for lists (using Font Awesome) */
+        .list-item-icon::before { 
+            font-family: 'Font Awesome 6 Free'; 
+            font-weight: 900; 
+            content: attr(data-icon); 
+            font-size: 1.1em;
         }
-        .telegram-section h4 {
+
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: rgba(0, 0, 0, 0.2); border-radius: 10px; overflow: hidden; } 
+        th { background: rgba(255, 215, 0, 0.15); color: var(--premium-golden-color); font-weight: 700; padding: 12px 15px; text-align: left; }
+        td { border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding: 10px 15px; }
+
+        /* Call to Action - Single Unified Box */
+        .cta-box {
+            background-color: var(--dark-navy);
+            border-radius: 25px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 2px solid var(--premium-golden-color);
+            position: relative;
+            overflow: hidden;
+            margin-top: 60px; /* Space from manifesto */
+        }
+
+        .cta-box::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="50" r="10" fill="%23ffd700" opacity="0.05"/></svg>');
+            background-size: 20px 20px;
+            opacity: 0.3;
+            animation: background-pan 30s linear infinite;
+        }
+
+        @keyframes background-pan {
+            from { background-position: 0 0; }
+            to { background-position: 100% 100%; }
+        }
+
+        .cta-box h3 {
             color: var(--premium-golden-color);
-            font-size: 1.2em;
-            margin-bottom: 10px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(1.6em, 5vw, 2.2em);
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+        }
+        .cta-box p {
+            color: var(--main-text-color);
+            font-weight: 500;
+            margin-bottom: 25px;
+            font-size: clamp(1.0em, 3.5vw, 1.15em);
         }
         .telegram-link {
             color: var(--premium-golden-color);
             font-weight: 800;
-            font-size: 1.3em;
+            font-size: 1.4em;
             display: block;
-            margin-bottom: 20px;
+            margin-bottom: 0;
+            text-decoration: none;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
         }
-        .join-button {
+        .action-button {
             display: inline-block;
-            background: linear-gradient(90deg, #138808, #FF9933);
+            background: linear-gradient(90deg, #138808, #FF9933); 
             color: white;
-            padding: 15px 30px;
+            padding: 15px 35px;
             border-radius: 10px;
             text-decoration: none;
-            font-weight: 800;
-            font-size: 1.2em;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            target="_blank" /* Open in new tab */
+            font-weight: 700;
+            font-size: clamp(1.1em, 4vw, 1.3em);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px; /* Space below button */
         }
-        
+        .action-button:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+            background: linear-gradient(90deg, #179b0c, #ffaa44);
+        }
+
+        /* New Button Style for PIL (Unique and Prominent) */
+        .pil-button {
+            display: block;
+            width: fit-content;
+            margin: 0 auto 30px auto;
+            background-color: var(--premium-golden-color);
+            color: var(--dark-navy);
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: clamp(1.1em, 4vw, 1.4em);
+            text-decoration: none;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .pil-button:hover {
+            background-color: #ffe066;
+            transform: translateY(-2px);
+            color: #000;
+        }
+
         /* Heading Bar for Logo/Headline - Subtle Tiranga Divider */
         .headline-bar {
             text-align: center;
             padding: 15px 0;
             border-bottom: 5px solid;
             border-image: linear-gradient(to right, #FF9933, #FFFFFF, #138808) 1;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
         }
-        /* New section for IP Address visual */
-        .ip-address-section {
-            background-color: rgba(255, 215, 0, 0.1); /* Golden tint */
-            padding: 20px;
-            margin-top: 30px;
-            border-radius: 15px;
-            text-align: center;
-            border: 1px dashed var(--premium-golden-color); /* Dashed golden border */
-            box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
-        }
-        .ip-address-section p {
-            font-family: 'Inter', monospace; /* Monospace font for tech feel */
-            color: var(--premium-golden-color);
-            font-size: clamp(0.9em, 3vw, 1.1em);
-            margin: 5px 0;
-            font-weight: 600;
-        }
-        .ip-address-section .label {
-            color: var(--main-text-color);
-            font-weight: 700;
-            margin-bottom: 5px;
-            display: block;
-        }
+
     </style>
 </head>
-<body>
+
+<body class="bg-dark text-white"> 
+
 
 <div class="container">
     <div class="glass-manifesto">
         
         <div class="headline-bar">
-             <h1 style="font-size: 2.5em; margin: 0;">DHARMA OS</h1>
-             <p class="highlight" style="font-size: 1.1em; margin-top: 5px;">फाउंडेशनल मेनिफेस्टो</p>
-             <span class="contact-info">महेन्द्र पाल माही (माहि अवतार SPR)</span>
-             <a href="tel:+919794459756" class="contact-info" target="_blank">9794459756</a>
+            <h1>DHARMA OS</h1>
+            <p class="highlight" style="font-size: 1.3em; margin-top: 5px;">फाउंडेशनल मेनिफेस्टो</p>
         </div>
+        
+        <a href="[PIL PDF का अंतिम सार्वजनिक लिंक यहाँ आएगा]" target="_blank" class="pil-button">
+            <i class="fas fa-gavel" style="margin-right: 10px;"></i> PIL / याचिका पढ़ें (FOUNDATIONAL DOCUMENT)
+        </a>
         
         <div class="image-container">
-            <img src="https://i.imgur.com/EN9rFHa.jpeg" alt="Visionary Leader Photo" class="premium-image">
-            
-            <img src="https://i.imgur.com/XRp882k.png" alt="DHARMA OS Logo" class="premium-image logo-style">
-            
-            <img src="https://i.imgur.com/b7VWJ3j.png" alt="Dharma Verified Seal" class="premium-image logo-style">
-
-            <img src="https://i.imgur.com/ixwbHce.png" alt="SMT Logo" class="premium-image logo-style">
+            <img src="https://i.imgur.com/XRp882k.png" alt="Company Logo 1" class="premium-image verified-logo">
+            <img src="https://i.imgur.com/b7VWJ3j.png" alt="Visionary Leader Photo" class="premium-image">
+            <img src="https://i.imgur.com/ixwbHce.png" alt="Dharma Verified Seal" class="premium-image verified-logo">
+            <img src="https://i.imgur.com/EN9rFHa.jpeg" alt="Fourth Symbol" class="premium-image verified-logo">
         </div>
-        <p style="text-align: center; font-size: 1.2em; font-weight: 700;">
+        
+        <p style="text-align: center; font-size: 1.3em; font-weight: 700;">
             <span class="highlight">डिजिटल नैतिकता, कॉर्पोरेट नियंत्रण नहीं</span> | 🌍 मानवता के लिए वैश्विक मानक
         </p>
-        
-        <div class="ip-address-section">
-            <span class="label">DHARMA OS IP Identity:</span>
-            <p>192.168.1.100 (Decentralized Node)</p>
-            <p>203.0.113.45 (Global Gateway)</p>
-            <p>2001:0db8::8a2e:0370:7334 (IPv6 Interface)</p>
-        </div>
-        
-        <h2>🎯 कौन हैं हम (THE FOUNDATION)</h2>
+
+
+        <h2>🎯 कौन हैं हम <span style="font-size: 0.7em; font-weight: 600;">(THE FOUNDATION)</span></h2>
         <ul>
-            <li>**संस्थापक:** <span class="highlight">संवेदना माही टेक्नोलॉजी प्राइवेट लिमिटेड</span></li>
-            <li>**दूरदर्शी:** <span class="highlight">महेंद्र पाल माही (माहि अवतार SPR)</span></li>
-            <li>**मिशन:** संवेदना-स्मारक परियोजना - आने वाली पीढ़ियों को यह याद दिलाना कि हमने कैसे अपनी <span class="highlight">डिजिटल संप्रभुता</span> वापस ली।</li>
-            <li>**हमारा मानक:** 🛡️ <span class="highlight">Dharma Verified - Ethics in Code</span></li>
+            <li class="list-item-icon" data-icon="\f0a1">**संस्थापक:** <span class="highlight">संवेदना माही टेक्नोलॉजी प्राइवेट लिमिटेड</span></li>
+            <li class="list-item-icon" data-icon="\f007">**दूरदर्शी:** <span class="highlight">महेंद्र पाल माही (माहि अवतार SPR)</span></li>
+            <li class="list-item-icon" data-icon="\f02e">**मिशन:** संवेदना-स्मारक परियोजना - आने वाली पीढ़ियों को यह याद दिलाना कि हमने कैसे अपनी <span class="highlight">डिजिटल संप्रभुता</span> वापस ली।</li>
+            <li class="list-item-icon" data-icon="\f51e">**हमारा मानक:** 🛡️ <span class="highlight">Dharma Verified - Ethics in Code</span></li>
         </ul>
 
-        <h2>📢 समस्या: एक शोषणकारी संरचनात्मक संकट</h2>
+
+        <h2>📢 समस्या: एक <span class="highlight">शोषणकारी संरचनात्मक संकट</span></h2>
         
-        <h3>❌ The Digital Industry's Broken Model</h3>
+        <h3><i class="fas fa-exclamation-triangle" style="color: var(--premium-golden-color); margin-right: 10px;"></i> The Digital Industry's Broken Model</h3>
         <p>आपका हर क्लिक, हर सर्च, और हर निजी बातचीत एक <span class="highlight">कमोडिटी</span> बन चुकी है। आपका व्यक्तिगत डेटा अरबों रुपये का मुनाफा पैदा कर रहा है — **आपके बिना किसी जानकारी या मुआवजे के**। यह पूरी डिजिटल इंडस्ट्री का <span class="highlight">संरचनात्मक संकट</span> है।</p>
 
-        <h3>🚨 भू-राजनीतिक संप्रभुता पर खतरा</h3>
+
+        <h3><i class="fas fa-landmark" style="color: var(--premium-golden-color); margin-right: 10px;"></i> भू-राजनीतिक संप्रभुता पर खतरा</h3>
         <p>अरबों नागरिकों का संवेदनशील डेटा कुछ निजी निगमों के अनन्य नियंत्रण में है, जो किसी भी लोकतांत्रिक प्रक्रिया के प्रति जवाबदेह नहीं हैं। यह केवल गोपनीयता का उल्लंघन नहीं है; यह <span class="highlight">राष्ट्रीय संप्रभुता</span> और लोकतांत्रिक अखंडता का मुद्दा है।</p>
         
-        <h3>🏛️ न्यायालयों द्वारा प्रमाणित साक्ष्य (Crucial Context)</h3>
+        <h3><i class="fas fa-gavel" style="color: var(--premium-golden-color); margin-right: 10px;"></i> न्यायालयों द्वारा प्रमाणित साक्ष्य (Crucial Context)</h3>
         <p>यह केवल एक सैद्धांतिक विचार नहीं है। <span class="highlight">वैश्विक न्यायालयों और नियामक संस्थाओं</span> ने बार-बार इस बात की पुष्टि की है कि तकनीकी दिग्गजों ने डेटा गोपनीयता और एंटी-ट्रस्ट कानूनों का उल्लंघन किया है। यह कानूनी मिसालें ही <span class="highlight">DHARMA OS की नींव</span> हैं, यह दर्शाती हैं कि **वर्तमान मॉडल असफल है**।</p>
 
-        <h2>✅ समाधान: DHARMA OS - नैतिकता का वैश्विक मानक</h2>
-        <p style="font-align: center; font-size: 1.2em; font-weight: 700;">
+
+        <h2>✅ समाधान: DHARMA OS - <span class="highlight">नैतिकता का वैश्विक मानक</span></h2>
+        <p style="font-size: 1.3em; font-weight: 700;">
             DHARMA OS कोई सॉफ्टवेयर नहीं, बल्कि एक <span class="highlight">व्यापक नैतिक ढाँचा</span> और एक <span class="highlight">प्रमाणीकरण मानक</span> है।
         </p>
         
         <h3>THE FOUR FOUNDATIONAL PILLARS</h3>
         
         <div>
-            <h3>🔐 PILLAR 1: डेटा संप्रभुता (Data Sovereignty)</h3>
+            <h3><i class="fas fa-lock" style="color: var(--premium-golden-color); margin-right: 10px;"></i> PILLAR 1: डेटा संप्रभुता (Data Sovereignty)</h3>
             <p><strong>सिद्धांत:</strong> आपका डेटा = आपकी संपत्ति।</p>
             <h4>✨ GRANULAR CONTROL DASHBOARD</h4>
             <table>
@@ -286,66 +350,41 @@
         </div>
         
         <div>
-            <h3>💰 PILLAR 2: उचित मुआवजा (Fair Compensation)</h3>
+            <h3><i class="fas fa-money-bill-wave" style="color: var(--premium-golden-color); margin-right: 10px;"></i> PILLAR 2: उचित मुआवजा (Fair Compensation)</h3>
             <p><strong>सिद्धांत:</strong> अगर आपके डेटा से लाभ होता है, तो आपको उसका <span class="highlight">निष्पक्ष हिस्सा</span> मिलना चाहिए।</p>
             <h4>⚖️ Dharma OS Fair Model:</h4>
             <p>कंपनी के शुद्ध लाभ का <span class="highlight">50% हिस्सा सीधे उपयोगकर्ता को</span> वितरित किया जाता है।</p>
             <p>यह चैरिटी नहीं है। यह <span class="highlight">उचित पूंजीवाद</span> है—हम मानते हैं कि उपयोगकर्ता डेटा बनाने वाले मजदूर हैं, और उन्हें अपने श्रम का फल मिलना चाहिए।</p>
         </div>
 
+
         <div>
-            <h3>🔍 PILLAR 3: पारदर्शिता (Transparency - ZKPH)</h3>
+            <h3><i class="fas fa-eye" style="color: var(--premium-golden-color); margin-right: 10px;"></i> PILLAR 3: पारदर्शिता (Transparency - ZKPH)</h3>
             <p><strong>सिद्धांत:</strong> Trust, but Verify — <span class="highlight">गणितीय रूप से</span>।</p>
             <p>**समाधान:** **जीरो-नॉलेज प्रूफ ऑफ ऑनेस्टी (ZKPH)** प्रोटोकॉल। ZKPH के माध्यम से, आप <span class="highlight">गणितीय रूप से सत्यापित</span> कर सकते हैं कि आपके डेटा का उपयोग वादे के अनुसार ही किया गया है। इसका मतलब है: कंपनियाँ अपनी ईमानदारी साबित करती हैं, बिना आपका निजी डेटा देखे।</p>
         </div>
         
         <div>
-            <h3>⚔️ PILLAR 4: कानूनी और शासन (Legal & Governance)</h3>
+            <h3><i class="fas fa-shield-alt" style="color: var(--premium-golden-color); margin-right: 10px;"></i> PILLAR 4: कानूनी और शासन (Legal & Governance)</h3>
             <p>संवेदना माही टेक्नोलॉजी एक <span class="highlight">स्वतंत्र गवर्नर</span> के रूप में **Dharma Verified** सील का प्रबंधन करती है।</p>
             <h4>🔍 6-चरणीय ऑडिट प्रक्रिया:</h4>
             <p>Dharma Verified मानक प्राप्त करने के लिए कंपनियों को कठोर <span class="highlight">6-चरणीय ऑडिट</span> से गुजरना पड़ता है, जिसमें कोड बेस की जाँच, ZKPH प्रोटोकॉल कार्यान्वयन, और उपयोगकर्ता मुआवज़े की वितरण प्रणाली का सत्यापन शामिल है।</p>
         </div>
 
-        <h2>📈 क्यों DHARMA OS सफल होगा (व्यावसायिक रणनीति)</h2>
+
+        <h2>📈 क्यों DHARMA OS <span class="highlight">सफल होगा</span> (व्यावसायिक रणनीति)</h2>
         <p>यह केवल नैतिक आवश्यकता नहीं है; यह भविष्य का <span class="highlight">व्यवसायिक मानक</span> है।</p>
         <ul>
-            <li><span class="highlight">कानूनी अनिवार्यता:</span> जैसे-जैसे सरकारें डेटा कानूनों को सख्त करेंगी, Dharma OS एक **तैयार, प्रमाणित समाधान** प्रदान करेगा।</li>
-            <li><span class="highlight">उपभोक्ता मांग:</span> उपभोक्ता तेजी से शोषणकारी मॉडलों से दूर जा रहे हैं। Dharma OS एक **विश्वसनीय विकल्प** प्रदान करता है।</li>
-            <li><span class="highlight">नियामक संरेखण:</span> यह ढाँचा वैश्विक गोपनीयता और एंटी-ट्रस्ट कानूनों के साथ पूरी तरह से संरेखित (aligned) है।</li>
-            <li><span class="highlight">ब्रांड विश्वसनीयता:</span> Dharma Verified सील कंपनियों को उनकी **नैतिक प्रतिबद्धता** के लिए एक प्रीमियम ब्रांडिंग देती है।</li>
+            <li class="list-item-icon" data-icon="\f24e"> <span class="highlight">कानूनी अनिवार्यता:</span> जैसे-जैसे सरकारें डेटा कानूनों को सख्त करेंगी, Dharma OS एक **तैयार, प्रमाणित समाधान** प्रदान करेगा।</li>
+            <li class="list-item-icon" data-icon="\f0c0"> <span class="highlight">उपभोक्ता मांग:</span> उपभोक्ता तेजी से शोषणकारी मॉडलों से दूर जा रहे हैं। Dharma OS एक **विश्वसनीय विकल्प** प्रदान करता है।</li>
+            <li class="list-item-icon" data-icon="\f0d1"> <span class="highlight">नियामक संरेखण:</span> यह ढाँचा वैश्विक गोपनीयता और एंटी-ट्रस्ट कानूनों के साथ पूरी तरह से संरेखित (aligned) है।</li>
+            <li class="list-item-icon" data-icon="\f51e"> <span class="highlight">ब्रांड विश्वसनीयता:</span> Dharma Verified सील कंपनियों को उनकी **नैतिक प्रतिबद्धता** के लिए एक प्रीमियम ब्रांडिंग देती है।</li>
         </ul>
         
-        <h2>🌟 THE VISION: MISSION 2047</h2>
+        <h2>🌟 THE VISION: <span class="highlight">MISSION 2047</span></h2>
         <p>भारत की आज़ादी के 100 साल पूरे होने तक, हम कल्पना करते हैं — और हम निर्माण करेंगे:</p>
         <ul>
-            <li><span class="highlight">डिजिटल रूप से संप्रभु:</span> हर भारतीय का डेटा, भारतीय नियंत्रण में।</li>
-            <li><span class="highlight">आर्थिक रूप से न्यायपूर्ण:</span> हर citizen को उनके data का fair share।</li>
-            <li><span class="highlight">वैश्विक मानक:</span> Dharma OS को दुनिया का **डिफ़ॉल्ट नैतिक ऑपरेटिंग सिस्टम** बनाना।</li>
-        </ul>
-        
-    </div>
-
-    <div class="cta-white-section">
-        <h3>📣 <span style="color: var(--dark-navy);">डिजिटल आंदोलन से जुड़िए</span></h3>
-        <p>बनिए <span class="highlight" style="color: var(--dark-navy);">डिजिटल सोल्जर</span>। स्वयं की रक्षा करें और राष्ट्र की रक्षा करें।</p>
-        <a href="https://t.me/DharmaOSSoldier" target="_blank" class="join-button" style="background: var(--premium-golden-color); color: var(--dark-navy);">अभी जुड़ें</a>
-    </div>
-
-    <div class="telegram-section">
-        <h4>लोक टॉकीज पर जुड़ें:</h4>
-        <p style="margin-bottom: 5px;">टेलीग्राम लिंक:</p>
-        <a href="https://t.me/DharmaOSSoldier" target="_blank" class="telegram-link">
-            @DharmaOSSoldier
-        </a>
-        <a href="https://t.me/DharmaOSSoldier" target="_blank" class="join-button">
-            टेलीग्राम ज्वाइन करें
-        </a>
-        <span class="contact-info" style="color: var(--main-text-color); margin-top: 15px; font-size: 0.9em;">
-            <a href="tel:+919794459756" style="color: var(--main-text-color); font-weight: 600;">सीधा संपर्क: 9794459756</a>
-        </span>
-    </div>
-
-</div>
-
-</body>
-</html>
+            <li class="list-item-icon" data-icon="\f023"><span class="highlight">डिजिटल रूप से संप्रभु:</span> हर भारतीय का डेटा, भारतीय नियंत्रण में।</li>
+            <li class="list-item-icon" data-icon="\f155"><span class="highlight">आर्थिक रूप से न्यायपूर्ण:</span> हर citizen को उनके data का fair share।</li>
+            <li class="list-item-icon" data-icon="\f0ac"><span class="highlight">वैश्विक मानक:</span> Dharma OS को दुनिया का **डिफ़ॉल्ट नैतिक ऑपरेटिंग सिस्टम** बनाना।</li>
+       
